@@ -14,8 +14,8 @@
 **Progresso:** 0/8 módulos concluídos
 
 **Módulo atual:** 01 - Fundamentos  
-**Próxima ação:**  
-**Data de início:**  
+**Próxima ação:** estudar Transformers (visão prática)  
+**Data de início:** 05/12/2026  
 **Meta de conclusão:**  
 
 ---
