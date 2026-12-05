@@ -30,7 +30,7 @@ yt-dlp -a recursos/modulo1-links.txt \
 
 Assista no player:
 ```bash
-mpv aulas/modulo1/*.mkv
+mpv aulas/modulo1/*.webm
 ```
 
 Se o yt-dlp falhar, atualize: `pip install -U yt-dlp`.

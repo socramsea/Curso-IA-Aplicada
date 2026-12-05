@@ -1,8 +1,8 @@
 # Recursos — Módulo 1
 
 ## Vídeos (baixar com `recursos/modulo1-links.txt`)
-1. 3Blue1Brown — But what is a GPT? (wjZofJX0v4M)
-2. 3Blue1Brown — Visualizing Attention (eMlx5fFNoYc)
+1. 3Blue1Brown — Transformers, the tech behind LLMs (cap. 5) (wjZofJX0v4M)
+2. 3Blue1Brown — Attention in transformers, step-by-step (cap. 6) (eMlx5fFNoYc)
 3. Andrej Karpathy — Let's build the GPT Tokenizer (zduSFxRajkE)
 
 ## Leitura
