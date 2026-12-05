@@ -16,7 +16,7 @@
 **Módulo atual:** 01 - Fundamentos  
 **Próxima ação:** estudar Transformers (visão prática)  
 **Data de início:** 05/12/2026  
-**Meta de conclusão:**  
+**Meta de conclusão:** DD/MM/AAAA  
 
 ---
 
