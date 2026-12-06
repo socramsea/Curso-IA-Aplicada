@@ -145,6 +145,11 @@ yt-dlp -a recursos/modulo1-links.txt \
 **Detalhes que já foram validados no download:**
 - O formato que baixa é `.webm`, não `.mkv` nem `.mp4`. Assista com `mpv aulas/modulo1/*.webm`.
 - Os 3 links estão certos, e os títulos acima são os títulos reais dos vídeos.
+- Para assistir com a legenda em português, o mpv pode pegar a legenda em inglês primeiro. Force o português:
+```
+mpv --slang=pt --sid=auto "aulas/modulo1/Transformers, the tech behind LLMs ｜ Deep Learning Chapter 5.webm"
+```
+Enquanto o vídeo roda, aperte `v` para trocar entre as legendas: português, inglês, e sem legenda.
 - Se a legenda der erro **429 (Too Many Requests)**, é o YouTube limitando pedidos. Espere 15 a 30 minutos e rode de novo, só a legenda:
 ```
 yt-dlp "https://www.youtube.com/watch?v=wjZofJX0v4M" \
