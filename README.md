@@ -1,6 +1,10 @@
 # Jornada de IA Aplicada — Do prompt à produção
 ## Applied AI Engineering Journey — From prompt to production
 
+![Do prompt à produção — Jornada de IA Aplicada, 8 módulos, 1 projeto por módulo](assets/banner.webp)
+
+*Do prompt à produção — 8 módulos, 1 projeto por módulo. / From prompt to production — 8 modules, 1 project per module.*
+
 > **Português:** Todo mundo ensina a usar IA. Aqui, a gente coloca IA em produção.
 > **English:** Everyone teaches how to use AI. Here, we put AI into production.
 
