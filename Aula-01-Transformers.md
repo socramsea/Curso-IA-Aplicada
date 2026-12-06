@@ -5,7 +5,11 @@
 **Tempo:** 60 a 90 minutos, fazendo junto.
 **Você vai precisar:** computador, VS Code, internet, e o repositório já clonado (Aula 0).
 
-**Importante, para entender o que é esta aula:** os vídeos são em inglês, com legenda em português. A aula, a explicação e a prática são em português, e você roda tudo direto na sua máquina, no seu terminal. Não precisa de Instagram, não precisa de anúncio, não precisa pagar nada para fazer esta aula. É você, o VS Code e o terminal.
+**Importante, para entender o que é esta aula:** os vídeos são em inglês, com legenda em português e em inglês, juntas. A aula, a explicação e a prática são em português, e você roda tudo direto na sua máquina, no seu terminal. Não precisa de Instagram, não precisa de anúncio, não precisa pagar nada para fazer esta aula. É você, o VS Code e o terminal.
+
+**Sobre o inglês:** os termos são em inglês, e é importante aprender inglês. Transformer, attention, token, context window, temperature, top-p — esses nomes não se traduzem, se usam em inglês no trabalho, no código e na documentação. Por isso a legenda é em português e em inglês, juntas: você entende em português, e aprende o termo em inglês. Não fuja do inglês, aprenda ele fazendo.
+
+**Sobre os nossos projetos:** os projetos que estão aqui são uma amostra, um exemplo. Eles servem para você ver como faz, e depois fazer o seu. Não copie e pare por aí. Aprenda com a amostra, e crie a sua versão, com o seu problema, com os seus dados.
 
 ## 0. Linux ou Windows — os comandos são quase iguais
 Nesta aula, os comandos são dados para os dois sistemas. Use só o do seu sistema.
