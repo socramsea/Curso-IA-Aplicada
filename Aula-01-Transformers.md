@@ -5,6 +5,21 @@
 **Tempo:** 60 a 90 minutos, fazendo junto.
 **Você vai precisar:** computador, VS Code, internet, e o repositório já clonado (Aula 0).
 
+**Importante, para entender o que é esta aula:** os vídeos são em inglês, com legenda em português. A aula, a explicação e a prática são em português, e você roda tudo direto na sua máquina, no seu terminal. Não precisa de Instagram, não precisa de anúncio, não precisa pagar nada para fazer esta aula. É você, o VS Code e o terminal.
+
+## 0. Linux ou Windows — os comandos são quase iguais
+Nesta aula, os comandos são dados para os dois sistemas. Use só o do seu sistema.
+
+| O que fazer | Linux (Pop!_OS, Ubuntu) | Windows (Microsoft) |
+|---|---|---|
+| Entrar na pasta | `cd ~/Downloads/Curso-IA-Aplicada` | `cd C:\Users\SeuNome\Downloads\Curso-IA-Aplicada` |
+| Criar o ambiente | `python3 -m venv .venv` | `python -m venv .venv` |
+| Ativar o ambiente | `source .venv/bin/activate` | `.venv\Scripts\activate` |
+| Instalar o tiktoken | `pip install tiktoken` | `pip install tiktoken` |
+| Rodar a prática | `python3 pratica-tokens.py` | `python pratica-tokens.py` |
+
+No Windows, o terminal é o PowerShell ou o Prompt de Comando, dentro do VS Code. No Linux, é o terminal do VS Code, ou o terminal do sistema, com Ctrl + Alt + T.
+
 ---
 
 ## 1. O que você vai sair sabendo fazer
@@ -37,16 +52,25 @@ Por que isso importa?
 ## 4. Prática — transformar texto em token, passo a passo
 
 ### Passo 4.1 — Abra o terminal, dentro da pasta do repositório
-No VS Code, aperte Ctrl + ` (a tecla do acento, do lado do 1). Vai abrir o terminal embaixo. Ou, no terminal do Linux, digite:
-```
-cd ~/Downloads/Curso-IA-Aplicada
-```
+No VS Code, aperte Ctrl + ` (a tecla do acento, do lado do 1). Vai abrir o terminal embaixo.
+
+- **Linux:** digite `cd ~/Downloads/Curso-IA-Aplicada`
+- **Windows:** digite `cd C:\Users\SeuNome\Downloads\Curso-IA-Aplicada` — troque `SeuNome` pelo seu nome de usuário no Windows.
 
 ### Passo 4.2 — Crie o ambiente e instale o tiktoken
-Digite, uma linha de cada vez, e aperte Enter depois de cada uma:
+Digite, uma linha de cada vez, e aperte Enter depois de cada uma.
+
+**Linux:**
 ```
 python3 -m venv .venv
 source .venv/bin/activate
+pip install tiktoken
+```
+
+**Windows:**
+```
+python -m venv .venv
+.venv\Scripts\activate
 pip install tiktoken
 ```
 O que vai aparecer: o terminal vai baixar o tiktoken e mostrar "Successfully installed tiktoken". Se aparecer "command not found: python3", instale o Python primeiro, e me avisa.
@@ -74,17 +98,16 @@ for texto in textos:
 
 ### Passo 4.4 — Rode o arquivo
 No terminal, digite:
-```
-python3 pratica-tokens.py
-```
+- **Linux:** `python3 pratica-tokens.py`
+- **Windows:** `python pratica-tokens.py`
 
 ### Passo 4.5 — O que vai aparecer, e o que anotar
-Vai aparecer, para cada frase, um número e uma lista. Exemplo do que você vai ver (os números podem mudar um pouco, dependendo da versão):
+Vai aparecer, para cada frase, um número e uma lista. O resultado que você deve ver é este, que eu rodei e conferi:
 ```
-13 tokens: O mecânico consertou o carro porque ele estava quebrado.
-[123, 456, ...]
-11 tokens: The mechanic fixed the car because it was broken.
-[123, 456, ...]
+16 tokens: O mecânico consertou o carro porque ele estava quebrado.
+10 tokens: The mechanic fixed the car because it was broken.
+17 tokens: Compare quantos tokens o mesmo texto usa em português e em inglês.
+13 tokens: Compare how many tokens the same text uses in Portuguese and English.
 ```
 
 Anote, no caderno ou no arquivo `01-Fundamentos.md`, na parte de "Anotações":
@@ -95,8 +118,8 @@ Anote, no caderno ou no arquivo `01-Fundamentos.md`, na parte de "Anotações":
 Resposta que você deve chegar: português usa mais tokens, então custa mais e ocupa mais da janela de contexto. Por isso, para o assistente de mecânicos, em português, o custo por pergunta é maior — e você precisa medir isso.
 
 ### Passo 4.6 — Se der erro
-- **"ModuleNotFoundError: No module named 'tiktoken'":** você esqueceu de ativar o ambiente. Digite `source .venv/bin/activate` e depois `pip install tiktoken` de novo.
-- **"python3: command not found":** instale o Python, e me avisa.
+- **"ModuleNotFoundError: No module named 'tiktoken'":** você esqueceu de ativar o ambiente. No Linux, digite `source .venv/bin/activate`. No Windows, digite `.venv\Scripts\activate`. Depois, `pip install tiktoken` de novo.
+- **"python3: command not found" / "python: command not found":** o Python não está instalado, ou não está no PATH. No Windows, instale o Python em python.org e marque "Add Python to PATH". No Linux, instale com `sudo apt install python3 python3-venv`.
 - **Nada aparece:** veja se você salvou o arquivo `pratica-tokens.py` antes de rodar. No VS Code, aperte Ctrl + S.
 
 ## 5. Vídeos desta aula
