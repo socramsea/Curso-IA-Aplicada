@@ -123,12 +123,39 @@ Resposta que você deve chegar: português usa mais tokens, então custa mais e 
 - **Nada aparece:** veja se você salvou o arquivo `pratica-tokens.py` antes de rodar. No VS Code, aperte Ctrl + S.
 
 ## 5. Vídeos desta aula
-Assista nesta ordem, com legenda em português:
-1. 3Blue1Brown — Transformers, the tech behind LLMs: https://www.youtube.com/watch?v=wjZofJX0v4M
-2. 3Blue1Brown — Attention in transformers, step-by-step: https://www.youtube.com/watch?v=eMlx5fFNoYc
+Assista nesta ordem, com legenda em português. Os títulos certos, conferidos no download:
+1. 3Blue1Brown — Transformers, the tech behind LLMs (cap. 5): https://www.youtube.com/watch?v=wjZofJX0v4M
+2. 3Blue1Brown — Attention in transformers, step-by-step (cap. 6): https://www.youtube.com/watch?v=eMlx5fFNoYc
 3. Andrej Karpathy — Let's build the GPT Tokenizer: https://www.youtube.com/watch?v=zduSFxRajkE
 
 Leitura: The Illustrated Transformer: https://jalammar.github.io/illustrated-transformer/
+
+Para baixar com legenda em português:
+```bash
+yt-dlp -a recursos/modulo1-links.txt \
+  -f "bv*[height<=720]+ba/b[height<=720]" \
+  --write-subs --write-auto-subs --sub-langs "pt,en" \
+  -o "aulas/modulo1/%(title)s.%(ext)s"
+```
+
+**Detalhes que já foram validados no download:**
+- O formato que baixa é `.webm`, não `.mkv` nem `.mp4`. Assista com `mpv aulas/modulo1/*.webm`.
+- Os 3 links estão certos, e os títulos acima são os títulos reais dos vídeos.
+- Se a legenda der erro **429 (Too Many Requests)**, é o YouTube limitando pedidos. Espere 15 a 30 minutos e rode de novo, só a legenda:
+```
+yt-dlp "https://www.youtube.com/watch?v=wjZofJX0v4M" \
+  --skip-download --write-subs --write-auto-subs --sub-langs "pt,en" \
+  --sleep-subtitles 5 \
+  -o "aulas/modulo1/%(title)s.%(ext)s"
+```
+O yt-dlp pula o que já baixou.
+- Se aparecer o aviso de JavaScript runtime, instale o Node e configure:
+```
+sudo apt install nodejs
+mkdir -p ~/.config/yt-dlp
+echo "--js-runtimes node" >> ~/.config/yt-dlp/config
+```
+No Windows, instale o Node em nodejs.org.
 
 ## 6. Exercício para ensinar depois
 Explique, em no máximo 5 frases:
